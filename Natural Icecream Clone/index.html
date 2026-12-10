@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Natural Ice Cream - Simple Website Clone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Naturals</h2>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#flavours">Flavours</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button class="menu-btn" onclick="toggleMenu()">☰</button>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section class="hero" id="home">
+        <div class="hero-text">
+            <p class="small-heading">MADE WITH REAL FRUITS</p>
+            <h1>Happiness in<br>Every Scoop!</h1>
+            <p>Enjoy fresh and delicious ice creams made with simple ingredients.</p>
+            <a href="#flavours" class="btn">Explore Flavours</a>
+        </div>
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=800" alt="Ice cream in a bowl">
+        </div>
+    </section>
+
+    <!-- Flavours Section -->
+    <section class="flavours" id="flavours">
+        <h2>Our Popular Flavours</h2>
+        <p class="section-description">Choose your favourite scoop!</p>
+
+        <div class="product-container">
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1497034825429-c343d7c6a68f?w=500" alt="Chocolate ice cream">
+                <h3>Chocolate</h3>
+                <p>Rich and creamy chocolate flavour.</p>
+                <h4>₹80</h4>
+                <button onclick="addToCart('Chocolate')">Add to Cart</button>
+            </div>
+
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1501446529957-6226bd447c46?w=500" alt="Strawberry ice cream">
+                <h3>Strawberry</h3>
+                <p>Sweet and fresh strawberry taste.</p>
+                <h4>₹90</h4>
+                <button onclick="addToCart('Strawberry')">Add to Cart</button>
+            </div>
+
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1560008581-09826d1de69e?w=500" alt="Vanilla ice cream">
+                <h3>Vanilla</h3>
+                <p>Classic and smooth vanilla flavour.</p>
+                <h4>₹70</h4>
+                <button onclick="addToCart('Vanilla')">Add to Cart</button>
+            </div>
+        </div>
+        <p class="cart-message" id="cartMessage">Items added: 0</p>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div>
+            <h2>A Little About Us</h2>
+            <p>We love making ice cream that brings happiness. Our simple idea is to serve tasty treats made with quality ingredients and lots of care.</p>
+            <p>From fruity flavours to classic favourites, there is something for everyone.</p>
+        </div>
+        <img src="https://images.unsplash.com/photo-1505394033641-40c6ad1178d7?w=700" alt="Ice cream dessert">
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <h2>Visit Us</h2>
+        <p>Have a question or want to know more about our flavours?</p>
+        <p>Email: hello@example.com</p>
+        <p>Phone: +91 98765 43210</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Naturals Ice Cream Website Clone | Made for learning</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
