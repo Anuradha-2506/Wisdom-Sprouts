@@ -1,0 +1,8 @@
+* { box-sizing: border-box; }
+body { margin: 0; padding: 35px 16px; font-family: Arial, sans-serif; }
+.gallery-page { max-width: 850px; margin: auto; }
+h1 { font-size: 24px; font-weight: 400; margin-bottom: 8px; }
+.gallery-page p { margin: 0 0 18px; }
+.gallery { width: min(100%, 520px); padding: 4px; border: 2px solid #222; display: grid; grid-template-columns: repeat(3, 1fr); gap: 5px; }
+.gallery img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 50%; display: block; }
+@media (max-width: 420px) { .gallery { gap: 3px; } }

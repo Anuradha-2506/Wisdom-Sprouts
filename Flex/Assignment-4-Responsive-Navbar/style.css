@@ -1,0 +1,19 @@
+* { box-sizing: border-box; }
+body { margin: 0; padding: 30px 16px; font-family: Arial, sans-serif; }
+.page { max-width: 850px; margin: auto; }
+h1 { font-size: 24px; font-weight: 400; margin-bottom: 24px; }
+.navbar { max-width: 700px; margin: 0 auto 26px; padding: 12px 16px; background: orangered; display: flex; align-items: center; gap: 18px; color: white; box-shadow: 3px 4px 5px #aaa; }
+.navbar a { color: white; text-decoration: none; font-size: 15px; white-space: nowrap; }
+.navbar .logo { font-weight: bold; }
+.search { display: flex; gap: 6px; margin-left: auto; min-width: 150px; }
+.search input { width: 100%; min-width: 0; border: 0; border-radius: 12px; padding: 5px 10px; }
+.search button { border: 0; border-radius: 12px; padding: 4px 12px; background: white; color: orangered; cursor: pointer; }
+.caption { max-width: 700px; margin: 30px auto 18px; color: #888; font-style: italic; font-size: 20px; }
+.narrow-demo { flex-wrap: wrap; }
+.narrow-demo .nav-links { display: flex; gap: 18px; align-items: center; }
+@media (max-width: 560px) {
+  .navbar { align-items: flex-start; flex-direction: column; gap: 12px; }
+  .narrow-demo .nav-links { flex-wrap: wrap; gap: 12px; }
+  .search { margin-left: 0; width: 100%; }
+  .caption { font-size: 17px; }
+}

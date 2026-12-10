@@ -1,0 +1,20 @@
+* { box-sizing: border-box; }
+body { margin: 0; padding: 24px 16px; font-family: Arial, sans-serif; }
+.page { max-width: 1000px; margin: auto; }
+h1 { font-size: 24px; font-weight: 400; }
+.sample { max-width: 900px; border: 1px solid #eee; }
+.sample header { padding: 16px; text-align: center; background: purple; color: white; font-weight: bold; }
+.articles { display: flex; gap: 8px; padding: 8px; background: #fff; }
+article { flex: 1; min-width: 0; padding: 12px; background: #00e6df; }
+article h2 { font-size: 16px; margin: 0 0 10px; }
+article p { font-size: 13px; line-height: 1.35; margin: 0; }
+.laptop-label { margin-top: 24px; }
+@media (max-width: 600px) {
+  .articles { flex-direction: column; }
+  article { min-height: 105px; }
+  article p { font-size: 12px; }
+}
+@media (min-width: 601px) {
+  .articles { flex-direction: row; }
+  article { min-height: 190px; }
+}
