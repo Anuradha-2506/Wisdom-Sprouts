@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Assignment I - CSS Grid</title>
+  <link rel="stylesheet" href="Assignment-1.css">
+</head>
+<body>
+  <main class="container">
+    <h1>📝 Assignment I</h1>
+
+    <section>
+      <h2>Assignment 1: Basic Grid Layout</h2>
+      <p>Create a 3x3 grid layout where each cell is 100px by 100px with a 10px gap. Fill it with 9 colored boxes.</p>
+      <div class="basic-grid">
+        <div class="box b1">1</div><div class="box b2">2</div><div class="box b3">3</div>
+        <div class="box b4">4</div><div class="box b5">5</div><div class="box b6">6</div>
+        <div class="box b7">7</div><div class="box b8">8</div><div class="box b9">9</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Assignment 2: Blog Page Layout</h2>
+      <p>Use named grid areas to create a layout with a header, sidebar, main content, and footer. Use <code>fr</code> units.</p>
+      <div class="blog-grid">
+        <header>Header</header>
+        <aside>Sidebar</aside>
+        <article><h3>Blog Main Content</h3><p>This is the main article area. It takes more space than the sidebar using fractional grid units.</p></article>
+        <footer>Footer</footer>
+      </div>
+    </section>
+
+    <section>
+      <h2>Assignment 3: Responsive Gallery</h2>
+      <p>Make a responsive image gallery using <code>auto-fit</code> and <code>minmax(150px, 1fr)</code>. Images should resize based on screen size.</p>
+      <div class="responsive-gallery">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=500" alt="Mountain landscape">
+        <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?w=500" alt="Ocean">
+        <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=500" alt="Lake and mountains">
+        <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=500" alt="Forest">
+        <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=500" alt="Sunrise">
+        <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=500" alt="Mountain lake">
+      </div>
+    </section>
+
+    <section>
+      <h2>Assignment 4: Dashboard Layout</h2>
+      <p>Create a dashboard using <code>grid-template-areas</code> with header, navigation, main, aside, and footer.</p>
+      <div class="dashboard">
+        <header>Header</header>
+        <nav>Navigation</nav>
+        <main><h3>Main Content</h3><p>Welcome to the dashboard. This is the main working area.</p></main>
+        <aside>Aside / Updates</aside>
+        <footer>Footer</footer>
+      </div>
+    </section>
+
+    <section>
+      <h2>Assignment 5: Card Layout with Implicit Grid</h2>
+      <p>Create a grid of cards. Each card contains an image, title, and description. Use <code>auto-fill</code> and <code>minmax</code> to make it responsive.</p>
+      <div class="card-grid">
+        <article class="card"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=500" alt="Mountain"><h3>Mountain View</h3><p>Explore beautiful mountain scenery and peaceful landscapes.</p></article>
+        <article class="card"><img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?w=500" alt="Sea"><h3>Ocean Breeze</h3><p>Enjoy the calm blue ocean and waves along the coast.</p></article>
+        <article class="card"><img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=500" alt="Forest"><h3>Green Forest</h3><p>Discover nature and walk through a beautiful green forest.</p></article>
+        <article class="card"><img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=500" alt="Lake"><h3>Lake Escape</h3><p>Relax beside a clear lake surrounded by mountains.</p></article>
+      </div>
+    </section>
+    
+  </main>
+</body>
+</html>

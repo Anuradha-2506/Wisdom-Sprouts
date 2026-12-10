@@ -1,0 +1,56 @@
+* { box-sizing: border-box; }
+body { margin: 0; padding: 24px; font-family: Arial, sans-serif; color: #222; background: #fafafa; }
+.container { max-width: 1100px; margin: auto; }
+h1 { margin-bottom: 8px; }
+section { margin: 38px 0; }
+h2 { margin-bottom: 16px; }
+img { display: block; width: 100%; object-fit: cover; }
+
+/* Gallery 1: uneven fruit collage */
+.fruit-gallery { display: grid; grid-template-columns: 1fr 1fr 1.2fr; grid-template-rows: 120px 120px 120px; gap: 8px; }
+.fruit-gallery img { height: 100%; }
+.fruit-gallery img:nth-child(1) { grid-column: 1; grid-row: 1; }
+.fruit-gallery img:nth-child(2) { grid-column: 2; grid-row: 1; }
+.fruit-gallery img:nth-child(3) { grid-column: 3; grid-row: 1 / span 2; }
+.fruit-gallery img:nth-child(4) { grid-column: 1 / span 2; grid-row: 2; }
+.fruit-gallery img:nth-child(5) { grid-column: 1; grid-row: 3; }
+.fruit-gallery img:nth-child(6) { grid-column: 2 / span 2; grid-row: 3; }
+
+/* Gallery 2: magazine layout */
+.magazine-gallery { display: grid; grid-template-columns: repeat(4, 1fr); grid-auto-rows: 145px; gap: 8px; }
+.tile { position: relative; background-size: cover; background-position: center; color: white; min-height: 120px; }
+.tile::after { content: ""; position: absolute; inset: 0; background: linear-gradient(transparent, #0008); }
+.tile span { position: absolute; z-index: 1; left: 14px; top: 14px; font-weight: bold; }
+.tile-one { grid-column: span 1; background-image: url('https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=600'); }
+.tile-two { grid-column: span 3; background-image: url('https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=900'); }
+.tile-three { grid-column: span 2; background-image: url('https://images.unsplash.com/photo-1500375592092-40eb2168fd21?w=800'); }
+.tile-four { grid-column: span 2; background-image: url('https://images.unsplash.com/photo-1511818966892-d7d671e672a2?w=800'); }
+.tile-five, .tile-six { grid-column: span 2; background-image: url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=600'); }
+
+/* Gallery 3: circles */
+.animal-gallery { max-width: 520px; padding: 18px; background: #d0b600; display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.animal-gallery img { aspect-ratio: 1; border-radius: 50%; border: 4px solid #e8d34b; }
+
+/* Gallery 4: angled-look landscape composition */
+.landscape-gallery { display: grid; grid-template-columns: 1fr 1fr 1fr; grid-template-rows: 130px 130px; gap: 5px; background: #ddd; padding: 5px; }
+.landscape-gallery img { height: 100%; }
+.landscape-a { grid-column: 1; grid-row: 1 / span 2; }
+.landscape-message { grid-column: 2; grid-row: 1; display: grid; place-items: center; text-align: center; padding: 15px; color: white; background: #777; font-weight: bold; }
+.landscape-b { grid-column: 3; grid-row: 1 / span 2; }
+.landscape-c { grid-column: 2; grid-row: 2; }
+
+/* Gallery 5: character grid */
+.character-gallery { max-width: 540px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; padding: 8px; background: #eee; }
+.character-gallery img { aspect-ratio: 1; }
+
+@media (max-width: 650px) {
+  body { padding: 14px; }
+  .fruit-gallery { grid-template-rows: repeat(3, 90px); }
+  .magazine-gallery { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 125px; }
+  .tile-one, .tile-two, .tile-three, .tile-four, .tile-five, .tile-six { grid-column: span 1; }
+  .landscape-gallery { grid-template-columns: 1fr 1fr; grid-template-rows: 120px 120px; }
+  .landscape-a { grid-column: 1; grid-row: 1; }
+  .landscape-message { grid-column: 2; grid-row: 1; }
+  .landscape-b { grid-column: 1; grid-row: 2; }
+  .landscape-c { grid-column: 2; grid-row: 2; }
+}
